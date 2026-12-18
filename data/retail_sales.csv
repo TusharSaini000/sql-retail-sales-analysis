@@ -1,0 +1,601 @@
+order_id,order_date,customer_id,category,product_name,region,city,quantity,unit_price,discount_percent,revenue,profit
+1,2026-01-01,CUST1096,Electronics,Bluetooth Speaker,West,Mumbai,1,1999,10,1799.1,559.72
+2,2026-01-01,CUST1106,Electronics,Bluetooth Speaker,South,Hyderabad,1,1999,0,1999.0,759.62
+3,2026-01-02,CUST1234,Clothing,Denim Jeans,West,Ahmedabad,1,1299,10,1169.1,363.72
+4,2026-01-03,CUST1009,Clothing,Hoodie,West,Pune,1,999,15,849.15,229.77
+5,2026-01-03,CUST1197,Electronics,Smart Watch,North,Lucknow,2,2999,5,5698.1,1979.34
+6,2026-01-04,CUST1118,Home & Kitchen,Water Bottle,West,Ahmedabad,1,399,0,399.0,151.62
+7,2026-01-04,CUST1250,Beauty,Lipstick,North,Jaipur,2,399,10,718.2,223.44
+8,2026-01-05,CUST1196,Sports,Cricket Bat,West,Mumbai,4,1999,0,7996.0,3038.48
+9,2026-01-05,CUST1207,Sports,Yoga Mat,South,Hyderabad,1,699,5,664.05,230.67
+10,2026-01-05,CUST1096,Clothing,Hoodie,North,Jaipur,1,999,5,949.05,329.67
+11,2026-01-05,CUST1176,Clothing,Running Shoes,West,Ahmedabad,1,1799,5,1709.05,593.67
+12,2026-01-05,CUST1162,Home & Kitchen,Bedsheet Set,West,Ahmedabad,1,1099,0,1099.0,417.62
+13,2026-01-05,CUST1188,Clothing,Denim Jeans,North,Delhi,4,1299,0,5196.0,1974.48
+14,2026-01-06,CUST1209,Home & Kitchen,Bedsheet Set,South,Chennai,1,1099,15,934.15,252.77
+15,2026-01-07,CUST1050,Home & Kitchen,Bedsheet Set,North,Lucknow,4,1099,10,3956.4,1230.88
+16,2026-01-07,CUST1226,Sports,Yoga Mat,West,Pune,1,699,15,594.15,160.77
+17,2026-01-08,CUST1002,Electronics,Smart Watch,South,Hyderabad,2,2999,5,5698.1,1979.34
+18,2026-01-08,CUST1004,Beauty,Face Wash,West,Ahmedabad,1,299,10,269.1,83.72
+19,2026-01-08,CUST1095,Home & Kitchen,Mixer Grinder,North,Lucknow,1,2499,5,2374.05,824.67
+20,2026-01-08,CUST1217,Sports,Cricket Bat,West,Pune,1,1999,10,1799.1,559.72
+21,2026-01-09,CUST1172,Beauty,Sunscreen,East,Patna,1,499,0,499.0,189.62
+22,2026-01-09,CUST1200,Electronics,Smart Watch,North,Lucknow,2,2999,5,5698.1,1979.34
+23,2026-01-09,CUST1020,Clothing,Cotton T-Shirt,West,Mumbai,1,599,15,509.15,137.77
+24,2026-01-10,CUST1039,Clothing,Hoodie,North,Delhi,3,999,0,2997.0,1138.86
+25,2026-01-10,CUST1149,Sports,Football,South,Hyderabad,2,799,5,1518.1,527.34
+26,2026-01-10,CUST1164,Home & Kitchen,Bedsheet Set,North,Jaipur,2,1099,5,2088.1,725.34
+27,2026-01-11,CUST1181,Clothing,Cotton T-Shirt,East,Patna,1,599,5,569.05,197.67
+28,2026-01-11,CUST1142,Clothing,Hoodie,West,Ahmedabad,1,999,10,899.1,279.72
+29,2026-01-12,CUST1078,Sports,Cricket Bat,North,Delhi,2,1999,5,3798.1,1319.34
+30,2026-01-12,CUST1119,Home & Kitchen,Non-Stick Pan,North,Jaipur,2,899,5,1708.1,593.34
+31,2026-01-12,CUST1102,Home & Kitchen,Mixer Grinder,North,Lucknow,3,2499,0,7497.0,2848.86
+32,2026-01-12,CUST1187,Home & Kitchen,Bedsheet Set,North,Jaipur,2,1099,10,1978.2,615.44
+33,2026-01-13,CUST1074,Electronics,Wireless Earbuds,West,Pune,3,1499,10,4047.3,1259.16
+34,2026-01-13,CUST1013,Sports,Yoga Mat,South,Bengaluru,1,699,0,699.0,265.62
+35,2026-01-13,CUST1044,Beauty,Face Wash,South,Chennai,1,299,0,299.0,113.62
+36,2026-01-13,CUST1147,Sports,Yoga Mat,South,Hyderabad,2,699,15,1188.3,321.54
+37,2026-01-14,CUST1169,Electronics,USB-C Charger,South,Hyderabad,1,799,10,719.1,223.72
+38,2026-01-15,CUST1221,Beauty,Shampoo,South,Bengaluru,1,349,0,349.0,132.62
+39,2026-01-15,CUST1128,Electronics,Bluetooth Speaker,North,Lucknow,1,1999,10,1799.1,559.72
+40,2026-01-15,CUST1223,Clothing,Running Shoes,West,Pune,2,1799,10,3238.2,1007.44
+41,2026-01-16,CUST1019,Beauty,Face Wash,South,Bengaluru,1,299,15,254.15,68.77
+42,2026-01-16,CUST1081,Electronics,USB-C Charger,West,Pune,1,799,0,799.0,303.62
+43,2026-01-16,CUST1212,Electronics,Wireless Earbuds,North,Delhi,1,1499,5,1424.05,494.67
+44,2026-01-16,CUST1150,Electronics,Wireless Earbuds,South,Bengaluru,2,1499,5,2848.1,989.34
+45,2026-01-17,CUST1091,Sports,Cricket Bat,North,Jaipur,1,1999,0,1999.0,759.62
+46,2026-01-17,CUST1166,Beauty,Sunscreen,North,Jaipur,1,499,10,449.1,139.72
+47,2026-01-17,CUST1151,Home & Kitchen,Water Bottle,West,Pune,2,399,10,718.2,223.44
+48,2026-01-17,CUST1225,Clothing,Denim Jeans,North,Lucknow,2,1299,0,2598.0,987.24
+49,2026-01-18,CUST1212,Home & Kitchen,Water Bottle,South,Chennai,2,399,0,798.0,303.24
+50,2026-01-18,CUST1221,Clothing,Hoodie,South,Hyderabad,2,999,0,1998.0,759.24
+51,2026-01-18,CUST1134,Sports,Yoga Mat,North,Lucknow,1,699,0,699.0,265.62
+52,2026-01-18,CUST1068,Beauty,Face Wash,North,Delhi,1,299,5,284.05,98.67
+53,2026-01-19,CUST1045,Home & Kitchen,Bedsheet Set,North,Delhi,1,1099,10,989.1,307.72
+54,2026-01-19,CUST1210,Clothing,Hoodie,South,Chennai,1,999,10,899.1,279.72
+55,2026-01-19,CUST1192,Sports,Football,South,Hyderabad,3,799,0,2397.0,910.86
+56,2026-01-20,CUST1206,Beauty,Lipstick,West,Pune,2,399,0,798.0,303.24
+57,2026-01-20,CUST1164,Sports,Cricket Bat,North,Jaipur,2,1999,5,3798.1,1319.34
+58,2026-01-20,CUST1056,Electronics,Bluetooth Speaker,North,Jaipur,1,1999,0,1999.0,759.62
+59,2026-01-20,CUST1163,Sports,Football,West,Pune,4,799,0,3196.0,1214.48
+60,2026-01-20,CUST1178,Beauty,Lipstick,South,Hyderabad,1,399,15,339.15,91.77
+61,2026-01-20,CUST1117,Sports,Football,East,Guwahati,2,799,10,1438.2,447.44
+62,2026-01-21,CUST1061,Electronics,Bluetooth Speaker,North,Jaipur,3,1999,0,5997.0,2278.86
+63,2026-01-21,CUST1142,Sports,Football,West,Ahmedabad,1,799,0,799.0,303.62
+64,2026-01-21,CUST1190,Home & Kitchen,Bedsheet Set,North,Lucknow,2,1099,0,2198.0,835.24
+65,2026-01-22,CUST1184,Sports,Cricket Bat,South,Chennai,3,1999,0,5997.0,2278.86
+66,2026-01-22,CUST1077,Home & Kitchen,Bedsheet Set,East,Guwahati,2,1099,10,1978.2,615.44
+67,2026-01-22,CUST1069,Sports,Cricket Bat,East,Kolkata,4,1999,10,7196.4,2238.88
+68,2026-01-22,CUST1101,Beauty,Lipstick,South,Hyderabad,1,399,0,399.0,151.62
+69,2026-01-22,CUST1115,Beauty,Shampoo,North,Jaipur,3,349,0,1047.0,397.86
+70,2026-01-22,CUST1142,Home & Kitchen,Water Bottle,West,Pune,4,399,5,1516.2,526.68
+71,2026-01-24,CUST1129,Sports,Dumbbell Set,North,Delhi,1,1499,5,1424.05,494.67
+72,2026-01-24,CUST1080,Sports,Yoga Mat,North,Delhi,1,699,0,699.0,265.62
+73,2026-01-24,CUST1224,Clothing,Running Shoes,North,Delhi,2,1799,5,3418.1,1187.34
+74,2026-01-24,CUST1166,Beauty,Sunscreen,West,Pune,1,499,5,474.05,164.67
+75,2026-01-25,CUST1012,Clothing,Hoodie,East,Kolkata,2,999,0,1998.0,759.24
+76,2026-01-25,CUST1197,Sports,Dumbbell Set,West,Ahmedabad,1,1499,0,1499.0,569.62
+77,2026-01-25,CUST1222,Beauty,Shampoo,West,Pune,3,349,0,1047.0,397.86
+78,2026-01-25,CUST1199,Sports,Dumbbell Set,South,Hyderabad,1,1499,10,1349.1,419.72
+79,2026-01-26,CUST1111,Sports,Dumbbell Set,East,Guwahati,2,1499,0,2998.0,1139.24
+80,2026-01-26,CUST1085,Home & Kitchen,Mixer Grinder,South,Hyderabad,1,2499,0,2499.0,949.62
+81,2026-01-26,CUST1190,Clothing,Hoodie,East,Kolkata,1,999,0,999.0,379.62
+82,2026-01-26,CUST1142,Beauty,Lipstick,North,Lucknow,2,399,5,758.1,263.34
+83,2026-01-26,CUST1233,Sports,Cricket Bat,East,Guwahati,1,1999,0,1999.0,759.62
+84,2026-01-27,CUST1075,Sports,Football,South,Bengaluru,1,799,0,799.0,303.62
+85,2026-01-27,CUST1214,Home & Kitchen,Bedsheet Set,North,Delhi,1,1099,5,1044.05,362.67
+86,2026-01-28,CUST1159,Clothing,Hoodie,South,Hyderabad,1,999,5,949.05,329.67
+87,2026-01-28,CUST1249,Clothing,Cotton T-Shirt,South,Chennai,1,599,10,539.1,167.72
+88,2026-01-28,CUST1131,Home & Kitchen,Non-Stick Pan,East,Kolkata,1,899,0,899.0,341.62
+89,2026-01-28,CUST1149,Clothing,Hoodie,East,Kolkata,1,999,15,849.15,229.77
+90,2026-01-28,CUST1025,Beauty,Shampoo,East,Patna,2,349,15,593.3,160.54
+91,2026-01-28,CUST1177,Electronics,USB-C Charger,West,Mumbai,1,799,10,719.1,223.72
+92,2026-01-28,CUST1161,Beauty,Lipstick,West,Ahmedabad,2,399,0,798.0,303.24
+93,2026-01-28,CUST1188,Beauty,Shampoo,East,Patna,1,349,0,349.0,132.62
+94,2026-01-28,CUST1245,Sports,Yoga Mat,West,Ahmedabad,2,699,0,1398.0,531.24
+95,2026-02-01,CUST1236,Sports,Cricket Bat,South,Hyderabad,1,1999,5,1899.05,659.67
+96,2026-02-02,CUST1181,Sports,Cricket Bat,South,Chennai,2,1999,0,3998.0,1519.24
+97,2026-02-02,CUST1109,Beauty,Face Wash,South,Hyderabad,2,299,10,538.2,167.44
+98,2026-02-02,CUST1110,Beauty,Face Wash,South,Chennai,1,299,0,299.0,113.62
+99,2026-02-03,CUST1222,Electronics,Bluetooth Speaker,East,Patna,4,1999,15,6796.6,1839.08
+100,2026-02-03,CUST1058,Beauty,Lipstick,North,Lucknow,1,399,20,319.2,71.82
+101,2026-02-03,CUST1167,Home & Kitchen,Water Bottle,North,Delhi,3,399,10,1077.3,335.16
+102,2026-02-04,CUST1211,Beauty,Sunscreen,South,Hyderabad,2,499,5,948.1,329.34
+103,2026-02-04,CUST1002,Beauty,Shampoo,North,Delhi,1,349,10,314.1,97.72
+104,2026-02-05,CUST1045,Home & Kitchen,Mixer Grinder,North,Jaipur,1,2499,10,2249.1,699.72
+105,2026-02-05,CUST1115,Beauty,Lipstick,North,Jaipur,1,399,0,399.0,151.62
+106,2026-02-05,CUST1180,Beauty,Lipstick,North,Lucknow,4,399,0,1596.0,606.48
+107,2026-02-05,CUST1226,Sports,Football,East,Guwahati,1,799,0,799.0,303.62
+108,2026-02-05,CUST1126,Home & Kitchen,Bedsheet Set,East,Guwahati,2,1099,10,1978.2,615.44
+109,2026-02-06,CUST1199,Sports,Yoga Mat,West,Pune,2,699,15,1188.3,321.54
+110,2026-02-06,CUST1045,Electronics,Wireless Earbuds,East,Patna,2,1499,10,2698.2,839.44
+111,2026-02-06,CUST1205,Sports,Dumbbell Set,North,Lucknow,1,1499,5,1424.05,494.67
+112,2026-02-06,CUST1190,Home & Kitchen,Mixer Grinder,West,Ahmedabad,2,2499,0,4998.0,1899.24
+113,2026-02-07,CUST1071,Clothing,Hoodie,North,Jaipur,2,999,5,1898.1,659.34
+114,2026-02-07,CUST1211,Clothing,Cotton T-Shirt,North,Jaipur,4,599,5,2276.2,790.68
+115,2026-02-08,CUST1012,Home & Kitchen,Water Bottle,North,Jaipur,2,399,0,798.0,303.24
+116,2026-02-08,CUST1096,Beauty,Sunscreen,West,Ahmedabad,1,499,0,499.0,189.62
+117,2026-02-08,CUST1099,Sports,Cricket Bat,West,Pune,2,1999,5,3798.1,1319.34
+118,2026-02-08,CUST1008,Sports,Cricket Bat,North,Lucknow,2,1999,15,3398.3,919.54
+119,2026-02-08,CUST1222,Clothing,Hoodie,East,Patna,2,999,5,1898.1,659.34
+120,2026-02-08,CUST1225,Beauty,Shampoo,North,Delhi,1,349,10,314.1,97.72
+121,2026-02-09,CUST1185,Beauty,Shampoo,North,Jaipur,1,349,15,296.65,80.27
+122,2026-02-09,CUST1240,Clothing,Cotton T-Shirt,North,Delhi,1,599,5,569.05,197.67
+123,2026-02-10,CUST1116,Beauty,Face Wash,West,Ahmedabad,1,299,15,254.15,68.77
+124,2026-02-10,CUST1090,Home & Kitchen,Non-Stick Pan,East,Guwahati,2,899,0,1798.0,683.24
+125,2026-02-11,CUST1108,Home & Kitchen,Bedsheet Set,West,Pune,1,1099,20,879.2,197.82
+126,2026-02-12,CUST1112,Electronics,Bluetooth Speaker,West,Pune,1,1999,10,1799.1,559.72
+127,2026-02-12,CUST1093,Beauty,Face Wash,South,Chennai,1,299,5,284.05,98.67
+128,2026-02-12,CUST1189,Electronics,Wireless Earbuds,West,Mumbai,2,1499,0,2998.0,1139.24
+129,2026-02-12,CUST1003,Beauty,Face Wash,North,Lucknow,3,299,5,852.15,296.01
+130,2026-02-13,CUST1180,Beauty,Lipstick,North,Delhi,2,399,5,758.1,263.34
+131,2026-02-13,CUST1242,Clothing,Cotton T-Shirt,East,Patna,1,599,0,599.0,227.62
+132,2026-02-13,CUST1201,Home & Kitchen,Bedsheet Set,North,Lucknow,2,1099,20,1758.4,395.64
+133,2026-02-13,CUST1052,Home & Kitchen,Mixer Grinder,West,Pune,1,2499,15,2124.15,574.77
+134,2026-02-13,CUST1229,Home & Kitchen,Water Bottle,East,Guwahati,3,399,10,1077.3,335.16
+135,2026-02-13,CUST1031,Beauty,Sunscreen,East,Patna,1,499,0,499.0,189.62
+136,2026-02-14,CUST1172,Electronics,Wireless Earbuds,North,Delhi,2,1499,5,2848.1,989.34
+137,2026-02-14,CUST1186,Beauty,Lipstick,North,Delhi,2,399,10,718.2,223.44
+138,2026-02-14,CUST1181,Beauty,Sunscreen,East,Patna,1,499,0,499.0,189.62
+139,2026-02-14,CUST1223,Sports,Cricket Bat,East,Kolkata,1,1999,0,1999.0,759.62
+140,2026-02-14,CUST1245,Clothing,Denim Jeans,East,Kolkata,1,1299,0,1299.0,493.62
+141,2026-02-14,CUST1104,Beauty,Face Wash,South,Hyderabad,2,299,10,538.2,167.44
+142,2026-02-15,CUST1145,Clothing,Cotton T-Shirt,West,Ahmedabad,1,599,0,599.0,227.62
+143,2026-02-15,CUST1175,Beauty,Lipstick,North,Lucknow,3,399,5,1137.15,395.01
+144,2026-02-15,CUST1119,Electronics,Bluetooth Speaker,West,Ahmedabad,1,1999,0,1999.0,759.62
+145,2026-02-15,CUST1081,Beauty,Sunscreen,West,Pune,1,499,5,474.05,164.67
+146,2026-02-16,CUST1122,Clothing,Running Shoes,South,Hyderabad,3,1799,5,5127.15,1781.01
+147,2026-02-16,CUST1106,Beauty,Shampoo,North,Jaipur,2,349,0,698.0,265.24
+148,2026-02-16,CUST1071,Home & Kitchen,Mixer Grinder,West,Mumbai,1,2499,5,2374.05,824.67
+149,2026-02-16,CUST1148,Sports,Football,West,Mumbai,1,799,15,679.15,183.77
+150,2026-02-16,CUST1095,Electronics,USB-C Charger,South,Bengaluru,1,799,0,799.0,303.62
+151,2026-02-16,CUST1214,Home & Kitchen,Mixer Grinder,East,Guwahati,2,2499,20,3998.4,899.64
+152,2026-02-17,CUST1071,Home & Kitchen,Non-Stick Pan,West,Pune,1,899,20,719.2,161.82
+153,2026-02-17,CUST1206,Beauty,Face Wash,South,Bengaluru,1,299,10,269.1,83.72
+154,2026-02-17,CUST1184,Beauty,Lipstick,North,Lucknow,1,399,0,399.0,151.62
+155,2026-02-18,CUST1243,Clothing,Cotton T-Shirt,South,Chennai,2,599,10,1078.2,335.44
+156,2026-02-18,CUST1230,Sports,Cricket Bat,North,Lucknow,1,1999,5,1899.05,659.67
+157,2026-02-19,CUST1181,Beauty,Shampoo,South,Hyderabad,1,349,0,349.0,132.62
+158,2026-02-19,CUST1026,Beauty,Lipstick,West,Pune,1,399,10,359.1,111.72
+159,2026-02-20,CUST1007,Electronics,USB-C Charger,West,Mumbai,4,799,0,3196.0,1214.48
+160,2026-02-20,CUST1247,Electronics,Bluetooth Speaker,East,Guwahati,1,1999,5,1899.05,659.67
+161,2026-02-20,CUST1226,Beauty,Lipstick,North,Jaipur,2,399,5,758.1,263.34
+162,2026-02-20,CUST1182,Home & Kitchen,Non-Stick Pan,East,Guwahati,2,899,5,1708.1,593.34
+163,2026-02-20,CUST1097,Home & Kitchen,Non-Stick Pan,East,Guwahati,2,899,5,1708.1,593.34
+164,2026-02-21,CUST1113,Home & Kitchen,Mixer Grinder,West,Ahmedabad,1,2499,0,2499.0,949.62
+165,2026-02-21,CUST1043,Sports,Dumbbell Set,East,Guwahati,3,1499,0,4497.0,1708.86
+166,2026-02-21,CUST1085,Beauty,Sunscreen,West,Mumbai,3,499,10,1347.3,419.16
+167,2026-02-22,CUST1119,Electronics,Smart Watch,East,Kolkata,1,2999,0,2999.0,1139.62
+168,2026-02-22,CUST1011,Sports,Football,East,Guwahati,1,799,15,679.15,183.77
+169,2026-02-22,CUST1230,Electronics,USB-C Charger,South,Bengaluru,1,799,5,759.05,263.67
+170,2026-02-22,CUST1250,Beauty,Shampoo,West,Mumbai,1,349,10,314.1,97.72
+171,2026-02-23,CUST1229,Beauty,Face Wash,South,Bengaluru,1,299,10,269.1,83.72
+172,2026-02-23,CUST1120,Clothing,Cotton T-Shirt,East,Kolkata,1,599,0,599.0,227.62
+173,2026-02-23,CUST1089,Clothing,Hoodie,North,Lucknow,1,999,5,949.05,329.67
+174,2026-02-23,CUST1082,Clothing,Hoodie,South,Bengaluru,3,999,5,2847.15,989.01
+175,2026-02-23,CUST1109,Clothing,Cotton T-Shirt,South,Chennai,2,599,5,1138.1,395.34
+176,2026-02-23,CUST1077,Sports,Dumbbell Set,East,Guwahati,1,1499,10,1349.1,419.72
+177,2026-02-23,CUST1160,Electronics,Wireless Earbuds,North,Lucknow,1,1499,5,1424.05,494.67
+178,2026-02-23,CUST1177,Beauty,Shampoo,North,Jaipur,1,349,15,296.65,80.27
+179,2026-02-24,CUST1173,Home & Kitchen,Bedsheet Set,North,Jaipur,2,1099,0,2198.0,835.24
+180,2026-02-25,CUST1110,Clothing,Denim Jeans,South,Bengaluru,1,1299,5,1234.05,428.67
+181,2026-02-26,CUST1060,Home & Kitchen,Mixer Grinder,North,Delhi,1,2499,10,2249.1,699.72
+182,2026-02-26,CUST1199,Home & Kitchen,Bedsheet Set,North,Jaipur,2,1099,15,1868.3,505.54
+183,2026-02-27,CUST1014,Home & Kitchen,Mixer Grinder,North,Jaipur,2,2499,5,4748.1,1649.34
+184,2026-02-28,CUST1177,Sports,Football,South,Bengaluru,3,799,10,2157.3,671.16
+185,2026-03-01,CUST1214,Electronics,USB-C Charger,North,Lucknow,3,799,5,2277.15,791.01
+186,2026-03-01,CUST1119,Sports,Dumbbell Set,South,Bengaluru,4,1499,15,5096.6,1379.08
+187,2026-03-01,CUST1038,Electronics,Bluetooth Speaker,North,Jaipur,1,1999,0,1999.0,759.62
+188,2026-03-01,CUST1012,Beauty,Face Wash,North,Jaipur,2,299,5,568.1,197.34
+189,2026-03-01,CUST1123,Clothing,Running Shoes,West,Ahmedabad,1,1799,20,1439.2,323.82
+190,2026-03-01,CUST1209,Sports,Yoga Mat,East,Guwahati,4,699,0,2796.0,1062.48
+191,2026-03-02,CUST1110,Sports,Dumbbell Set,West,Ahmedabad,3,1499,5,4272.15,1484.01
+192,2026-03-02,CUST1028,Home & Kitchen,Water Bottle,East,Guwahati,2,399,15,678.3,183.54
+193,2026-03-02,CUST1035,Sports,Yoga Mat,West,Mumbai,1,699,5,664.05,230.67
+194,2026-03-03,CUST1178,Clothing,Running Shoes,North,Delhi,1,1799,10,1619.1,503.72
+195,2026-03-04,CUST1139,Beauty,Sunscreen,East,Guwahati,1,499,0,499.0,189.62
+196,2026-03-04,CUST1129,Electronics,Smart Watch,South,Chennai,1,2999,0,2999.0,1139.62
+197,2026-03-04,CUST1208,Beauty,Sunscreen,East,Patna,1,499,0,499.0,189.62
+198,2026-03-04,CUST1242,Electronics,Smart Watch,South,Chennai,1,2999,0,2999.0,1139.62
+199,2026-03-04,CUST1067,Beauty,Lipstick,North,Delhi,2,399,15,678.3,183.54
+200,2026-03-05,CUST1190,Beauty,Lipstick,North,Jaipur,1,399,0,399.0,151.62
+201,2026-03-05,CUST1106,Sports,Dumbbell Set,North,Lucknow,2,1499,10,2698.2,839.44
+202,2026-03-05,CUST1181,Clothing,Cotton T-Shirt,North,Delhi,2,599,0,1198.0,455.24
+203,2026-03-05,CUST1077,Home & Kitchen,Non-Stick Pan,South,Hyderabad,1,899,10,809.1,251.72
+204,2026-03-06,CUST1203,Clothing,Denim Jeans,West,Ahmedabad,1,1299,20,1039.2,233.82
+205,2026-03-06,CUST1223,Beauty,Sunscreen,West,Pune,1,499,10,449.1,139.72
+206,2026-03-06,CUST1227,Clothing,Denim Jeans,East,Patna,1,1299,10,1169.1,363.72
+207,2026-03-07,CUST1226,Beauty,Shampoo,South,Hyderabad,3,349,0,1047.0,397.86
+208,2026-03-07,CUST1077,Sports,Cricket Bat,North,Lucknow,2,1999,15,3398.3,919.54
+209,2026-03-07,CUST1023,Clothing,Cotton T-Shirt,West,Ahmedabad,2,599,15,1018.3,275.54
+210,2026-03-08,CUST1186,Clothing,Hoodie,South,Bengaluru,1,999,15,849.15,229.77
+211,2026-03-08,CUST1210,Electronics,Bluetooth Speaker,East,Patna,3,1999,0,5997.0,2278.86
+212,2026-03-09,CUST1193,Beauty,Face Wash,North,Lucknow,1,299,0,299.0,113.62
+213,2026-03-09,CUST1198,Clothing,Hoodie,South,Bengaluru,2,999,5,1898.1,659.34
+214,2026-03-10,CUST1190,Electronics,Bluetooth Speaker,West,Mumbai,2,1999,0,3998.0,1519.24
+215,2026-03-11,CUST1169,Electronics,USB-C Charger,South,Chennai,1,799,10,719.1,223.72
+216,2026-03-11,CUST1210,Home & Kitchen,Mixer Grinder,North,Jaipur,2,2499,0,4998.0,1899.24
+217,2026-03-12,CUST1143,Home & Kitchen,Mixer Grinder,North,Jaipur,1,2499,5,2374.05,824.67
+218,2026-03-14,CUST1055,Sports,Cricket Bat,East,Patna,1,1999,5,1899.05,659.67
+219,2026-03-14,CUST1189,Clothing,Running Shoes,South,Hyderabad,3,1799,15,4587.45,1241.31
+220,2026-03-14,CUST1148,Clothing,Running Shoes,South,Chennai,2,1799,0,3598.0,1367.24
+221,2026-03-14,CUST1045,Home & Kitchen,Mixer Grinder,South,Chennai,2,2499,5,4748.1,1649.34
+222,2026-03-15,CUST1066,Beauty,Face Wash,South,Bengaluru,1,299,0,299.0,113.62
+223,2026-03-15,CUST1243,Electronics,USB-C Charger,North,Jaipur,1,799,0,799.0,303.62
+224,2026-03-15,CUST1128,Sports,Dumbbell Set,East,Patna,1,1499,5,1424.05,494.67
+225,2026-03-15,CUST1204,Sports,Dumbbell Set,East,Kolkata,1,1499,0,1499.0,569.62
+226,2026-03-15,CUST1163,Clothing,Running Shoes,East,Kolkata,2,1799,0,3598.0,1367.24
+227,2026-03-16,CUST1180,Clothing,Running Shoes,South,Chennai,1,1799,15,1529.15,413.77
+228,2026-03-16,CUST1114,Clothing,Running Shoes,North,Jaipur,1,1799,15,1529.15,413.77
+229,2026-03-16,CUST1146,Clothing,Denim Jeans,West,Pune,3,1299,0,3897.0,1480.86
+230,2026-03-16,CUST1047,Clothing,Cotton T-Shirt,East,Guwahati,2,599,10,1078.2,335.44
+231,2026-03-16,CUST1004,Beauty,Face Wash,North,Lucknow,1,299,0,299.0,113.62
+232,2026-03-16,CUST1229,Sports,Cricket Bat,South,Hyderabad,2,1999,10,3598.2,1119.44
+233,2026-03-17,CUST1244,Electronics,Bluetooth Speaker,East,Patna,2,1999,0,3998.0,1519.24
+234,2026-03-17,CUST1196,Electronics,USB-C Charger,North,Lucknow,1,799,0,799.0,303.62
+235,2026-03-17,CUST1036,Electronics,Wireless Earbuds,East,Guwahati,2,1499,10,2698.2,839.44
+236,2026-03-18,CUST1204,Clothing,Cotton T-Shirt,South,Bengaluru,1,599,15,509.15,137.77
+237,2026-03-18,CUST1193,Beauty,Sunscreen,West,Ahmedabad,3,499,5,1422.15,494.01
+238,2026-03-18,CUST1206,Home & Kitchen,Non-Stick Pan,North,Lucknow,2,899,0,1798.0,683.24
+239,2026-03-19,CUST1090,Sports,Yoga Mat,North,Lucknow,1,699,10,629.1,195.72
+240,2026-03-19,CUST1175,Electronics,Smart Watch,North,Delhi,2,2999,5,5698.1,1979.34
+241,2026-03-19,CUST1025,Home & Kitchen,Mixer Grinder,West,Ahmedabad,4,2499,10,8996.4,2798.88
+242,2026-03-20,CUST1077,Sports,Football,North,Lucknow,1,799,15,679.15,183.77
+243,2026-03-20,CUST1078,Clothing,Hoodie,East,Guwahati,2,999,15,1698.3,459.54
+244,2026-03-20,CUST1185,Beauty,Shampoo,North,Jaipur,2,349,15,593.3,160.54
+245,2026-03-20,CUST1106,Home & Kitchen,Bedsheet Set,North,Jaipur,4,1099,5,4176.2,1450.68
+246,2026-03-20,CUST1211,Beauty,Face Wash,West,Pune,1,299,5,284.05,98.67
+247,2026-03-20,CUST1030,Sports,Cricket Bat,North,Jaipur,1,1999,0,1999.0,759.62
+248,2026-03-21,CUST1059,Sports,Dumbbell Set,North,Delhi,2,1499,10,2698.2,839.44
+249,2026-03-21,CUST1175,Clothing,Running Shoes,East,Guwahati,2,1799,10,3238.2,1007.44
+250,2026-03-21,CUST1206,Beauty,Shampoo,North,Delhi,1,349,0,349.0,132.62
+251,2026-03-22,CUST1191,Electronics,USB-C Charger,West,Mumbai,1,799,15,679.15,183.77
+252,2026-03-22,CUST1066,Clothing,Hoodie,South,Hyderabad,1,999,5,949.05,329.67
+253,2026-03-22,CUST1049,Home & Kitchen,Water Bottle,South,Hyderabad,1,399,0,399.0,151.62
+254,2026-03-22,CUST1080,Beauty,Shampoo,West,Ahmedabad,1,349,0,349.0,132.62
+255,2026-03-22,CUST1068,Clothing,Denim Jeans,West,Mumbai,1,1299,0,1299.0,493.62
+256,2026-03-22,CUST1033,Sports,Cricket Bat,West,Pune,1,1999,10,1799.1,559.72
+257,2026-03-23,CUST1041,Beauty,Lipstick,North,Lucknow,2,399,0,798.0,303.24
+258,2026-03-23,CUST1240,Electronics,Smart Watch,South,Bengaluru,3,2999,0,8997.0,3418.86
+259,2026-03-23,CUST1209,Sports,Football,East,Kolkata,2,799,10,1438.2,447.44
+260,2026-03-23,CUST1071,Clothing,Cotton T-Shirt,West,Pune,1,599,15,509.15,137.77
+261,2026-03-24,CUST1248,Sports,Dumbbell Set,East,Patna,1,1499,0,1499.0,569.62
+262,2026-03-24,CUST1060,Sports,Dumbbell Set,North,Lucknow,1,1499,0,1499.0,569.62
+263,2026-03-25,CUST1238,Beauty,Lipstick,East,Kolkata,1,399,5,379.05,131.67
+264,2026-03-25,CUST1128,Clothing,Denim Jeans,South,Hyderabad,1,1299,15,1104.15,298.77
+265,2026-03-25,CUST1024,Sports,Cricket Bat,East,Patna,1,1999,5,1899.05,659.67
+266,2026-03-26,CUST1138,Sports,Football,South,Bengaluru,2,799,5,1518.1,527.34
+267,2026-03-27,CUST1172,Beauty,Lipstick,West,Pune,1,399,0,399.0,151.62
+268,2026-03-27,CUST1250,Beauty,Face Wash,North,Lucknow,3,299,10,807.3,251.16
+269,2026-03-27,CUST1043,Home & Kitchen,Non-Stick Pan,South,Chennai,2,899,0,1798.0,683.24
+270,2026-03-28,CUST1174,Electronics,Smart Watch,West,Pune,1,2999,5,2849.05,989.67
+271,2026-03-28,CUST1161,Beauty,Sunscreen,North,Jaipur,3,499,10,1347.3,419.16
+272,2026-03-28,CUST1034,Beauty,Lipstick,West,Ahmedabad,3,399,0,1197.0,454.86
+273,2026-04-01,CUST1108,Home & Kitchen,Water Bottle,West,Mumbai,1,399,10,359.1,111.72
+274,2026-04-01,CUST1073,Sports,Yoga Mat,West,Pune,2,699,5,1328.1,461.34
+275,2026-04-02,CUST1217,Clothing,Cotton T-Shirt,South,Hyderabad,1,599,0,599.0,227.62
+276,2026-04-02,CUST1166,Beauty,Sunscreen,North,Delhi,4,499,0,1996.0,758.48
+277,2026-04-02,CUST1179,Home & Kitchen,Water Bottle,West,Ahmedabad,1,399,5,379.05,131.67
+278,2026-04-02,CUST1046,Electronics,Wireless Earbuds,North,Delhi,1,1499,15,1274.15,344.77
+279,2026-04-02,CUST1081,Beauty,Shampoo,East,Kolkata,1,349,0,349.0,132.62
+280,2026-04-02,CUST1205,Electronics,Smart Watch,North,Jaipur,1,2999,5,2849.05,989.67
+281,2026-04-03,CUST1007,Sports,Football,North,Delhi,2,799,5,1518.1,527.34
+282,2026-04-03,CUST1175,Beauty,Face Wash,South,Hyderabad,1,299,20,239.2,53.82
+283,2026-04-04,CUST1084,Electronics,Wireless Earbuds,North,Lucknow,1,1499,5,1424.05,494.67
+284,2026-04-04,CUST1226,Electronics,USB-C Charger,South,Bengaluru,2,799,15,1358.3,367.54
+285,2026-04-05,CUST1214,Home & Kitchen,Water Bottle,West,Mumbai,1,399,0,399.0,151.62
+286,2026-04-05,CUST1129,Sports,Dumbbell Set,East,Kolkata,2,1499,0,2998.0,1139.24
+287,2026-04-05,CUST1244,Clothing,Denim Jeans,North,Delhi,2,1299,15,2208.3,597.54
+288,2026-04-06,CUST1017,Beauty,Face Wash,North,Delhi,1,299,5,284.05,98.67
+289,2026-04-06,CUST1188,Sports,Cricket Bat,West,Ahmedabad,3,1999,0,5997.0,2278.86
+290,2026-04-07,CUST1136,Clothing,Cotton T-Shirt,South,Bengaluru,1,599,10,539.1,167.72
+291,2026-04-07,CUST1103,Beauty,Sunscreen,South,Bengaluru,1,499,10,449.1,139.72
+292,2026-04-08,CUST1076,Beauty,Lipstick,East,Patna,1,399,0,399.0,151.62
+293,2026-04-08,CUST1096,Beauty,Sunscreen,West,Mumbai,1,499,0,499.0,189.62
+294,2026-04-08,CUST1199,Electronics,Bluetooth Speaker,East,Kolkata,1,1999,10,1799.1,559.72
+295,2026-04-09,CUST1219,Home & Kitchen,Non-Stick Pan,East,Guwahati,1,899,10,809.1,251.72
+296,2026-04-09,CUST1070,Beauty,Lipstick,North,Lucknow,1,399,5,379.05,131.67
+297,2026-04-09,CUST1199,Home & Kitchen,Water Bottle,South,Chennai,1,399,0,399.0,151.62
+298,2026-04-09,CUST1171,Clothing,Hoodie,West,Ahmedabad,1,999,10,899.1,279.72
+299,2026-04-10,CUST1142,Sports,Football,West,Ahmedabad,1,799,10,719.1,223.72
+300,2026-04-10,CUST1116,Home & Kitchen,Mixer Grinder,East,Patna,1,2499,0,2499.0,949.62
+301,2026-04-10,CUST1166,Beauty,Shampoo,North,Jaipur,2,349,20,558.4,125.64
+302,2026-04-10,CUST1198,Sports,Football,North,Delhi,2,799,5,1518.1,527.34
+303,2026-04-10,CUST1182,Home & Kitchen,Mixer Grinder,West,Pune,1,2499,0,2499.0,949.62
+304,2026-04-11,CUST1241,Home & Kitchen,Non-Stick Pan,South,Hyderabad,1,899,5,854.05,296.67
+305,2026-04-12,CUST1205,Home & Kitchen,Water Bottle,West,Ahmedabad,1,399,10,359.1,111.72
+306,2026-04-12,CUST1060,Electronics,Bluetooth Speaker,North,Delhi,1,1999,0,1999.0,759.62
+307,2026-04-13,CUST1148,Electronics,Smart Watch,South,Hyderabad,2,2999,15,5098.3,1379.54
+308,2026-04-13,CUST1048,Home & Kitchen,Bedsheet Set,East,Kolkata,4,1099,0,4396.0,1670.48
+309,2026-04-13,CUST1157,Sports,Dumbbell Set,North,Delhi,2,1499,0,2998.0,1139.24
+310,2026-04-13,CUST1022,Electronics,Smart Watch,West,Pune,2,2999,10,5398.2,1679.44
+311,2026-04-13,CUST1148,Home & Kitchen,Water Bottle,South,Bengaluru,2,399,10,718.2,223.44
+312,2026-04-14,CUST1226,Sports,Cricket Bat,North,Jaipur,2,1999,0,3998.0,1519.24
+313,2026-04-14,CUST1105,Electronics,Bluetooth Speaker,West,Mumbai,1,1999,0,1999.0,759.62
+314,2026-04-15,CUST1082,Clothing,Cotton T-Shirt,East,Guwahati,1,599,15,509.15,137.77
+315,2026-04-15,CUST1156,Home & Kitchen,Water Bottle,West,Pune,2,399,0,798.0,303.24
+316,2026-04-16,CUST1223,Home & Kitchen,Water Bottle,North,Lucknow,1,399,15,339.15,91.77
+317,2026-04-16,CUST1079,Electronics,Wireless Earbuds,South,Hyderabad,1,1499,5,1424.05,494.67
+318,2026-04-16,CUST1153,Sports,Dumbbell Set,West,Mumbai,2,1499,10,2698.2,839.44
+319,2026-04-16,CUST1243,Electronics,Bluetooth Speaker,North,Lucknow,1,1999,5,1899.05,659.67
+320,2026-04-17,CUST1040,Beauty,Sunscreen,North,Jaipur,1,499,10,449.1,139.72
+321,2026-04-17,CUST1100,Sports,Yoga Mat,South,Chennai,3,699,0,2097.0,796.86
+322,2026-04-17,CUST1119,Sports,Dumbbell Set,South,Hyderabad,1,1499,0,1499.0,569.62
+323,2026-04-17,CUST1100,Clothing,Denim Jeans,East,Kolkata,2,1299,0,2598.0,987.24
+324,2026-04-18,CUST1171,Clothing,Hoodie,West,Mumbai,1,999,10,899.1,279.72
+325,2026-04-18,CUST1130,Sports,Football,North,Delhi,2,799,10,1438.2,447.44
+326,2026-04-18,CUST1242,Clothing,Denim Jeans,East,Guwahati,1,1299,10,1169.1,363.72
+327,2026-04-18,CUST1202,Home & Kitchen,Bedsheet Set,West,Ahmedabad,1,1099,15,934.15,252.77
+328,2026-04-18,CUST1158,Electronics,Wireless Earbuds,North,Delhi,1,1499,15,1274.15,344.77
+329,2026-04-19,CUST1007,Beauty,Shampoo,North,Jaipur,1,349,5,331.55,115.17
+330,2026-04-19,CUST1105,Clothing,Cotton T-Shirt,West,Ahmedabad,1,599,5,569.05,197.67
+331,2026-04-19,CUST1081,Sports,Cricket Bat,South,Chennai,4,1999,0,7996.0,3038.48
+332,2026-04-20,CUST1141,Electronics,Wireless Earbuds,West,Mumbai,1,1499,10,1349.1,419.72
+333,2026-04-21,CUST1196,Electronics,Bluetooth Speaker,South,Bengaluru,3,1999,10,5397.3,1679.16
+334,2026-04-21,CUST1140,Sports,Dumbbell Set,West,Pune,2,1499,0,2998.0,1139.24
+335,2026-04-21,CUST1046,Electronics,USB-C Charger,East,Kolkata,1,799,5,759.05,263.67
+336,2026-04-21,CUST1019,Sports,Football,North,Lucknow,2,799,10,1438.2,447.44
+337,2026-04-22,CUST1108,Beauty,Shampoo,North,Lucknow,1,349,0,349.0,132.62
+338,2026-04-22,CUST1041,Electronics,Wireless Earbuds,West,Pune,3,1499,10,4047.3,1259.16
+339,2026-04-22,CUST1036,Beauty,Sunscreen,West,Pune,1,499,0,499.0,189.62
+340,2026-04-22,CUST1208,Clothing,Running Shoes,East,Patna,1,1799,5,1709.05,593.67
+341,2026-04-22,CUST1126,Home & Kitchen,Bedsheet Set,North,Delhi,4,1099,5,4176.2,1450.68
+342,2026-04-22,CUST1047,Home & Kitchen,Water Bottle,South,Bengaluru,2,399,15,678.3,183.54
+343,2026-04-22,CUST1001,Home & Kitchen,Water Bottle,East,Kolkata,1,399,10,359.1,111.72
+344,2026-04-23,CUST1002,Sports,Dumbbell Set,South,Chennai,2,1499,10,2698.2,839.44
+345,2026-04-23,CUST1223,Beauty,Shampoo,North,Delhi,1,349,0,349.0,132.62
+346,2026-04-23,CUST1195,Clothing,Hoodie,North,Jaipur,2,999,15,1698.3,459.54
+347,2026-04-23,CUST1057,Beauty,Sunscreen,South,Bengaluru,2,499,10,898.2,279.44
+348,2026-04-24,CUST1087,Electronics,Bluetooth Speaker,East,Guwahati,1,1999,5,1899.05,659.67
+349,2026-04-24,CUST1052,Clothing,Cotton T-Shirt,North,Delhi,1,599,5,569.05,197.67
+350,2026-04-24,CUST1113,Clothing,Denim Jeans,West,Mumbai,2,1299,10,2338.2,727.44
+351,2026-04-24,CUST1228,Home & Kitchen,Water Bottle,North,Lucknow,1,399,0,399.0,151.62
+352,2026-04-24,CUST1189,Sports,Yoga Mat,North,Lucknow,1,699,0,699.0,265.62
+353,2026-04-24,CUST1046,Sports,Football,North,Lucknow,4,799,0,3196.0,1214.48
+354,2026-04-25,CUST1218,Beauty,Sunscreen,South,Hyderabad,1,499,0,499.0,189.62
+355,2026-04-25,CUST1150,Clothing,Denim Jeans,South,Hyderabad,1,1299,0,1299.0,493.62
+356,2026-04-25,CUST1027,Electronics,Bluetooth Speaker,West,Pune,1,1999,20,1599.2,359.82
+357,2026-04-25,CUST1041,Clothing,Running Shoes,South,Chennai,1,1799,0,1799.0,683.62
+358,2026-04-26,CUST1086,Clothing,Denim Jeans,East,Patna,1,1299,5,1234.05,428.67
+359,2026-04-26,CUST1069,Clothing,Running Shoes,South,Hyderabad,1,1799,0,1799.0,683.62
+360,2026-04-26,CUST1122,Electronics,Bluetooth Speaker,South,Hyderabad,2,1999,0,3998.0,1519.24
+361,2026-04-26,CUST1155,Sports,Yoga Mat,North,Jaipur,2,699,0,1398.0,531.24
+362,2026-04-26,CUST1102,Home & Kitchen,Mixer Grinder,North,Lucknow,2,2499,0,4998.0,1899.24
+363,2026-04-26,CUST1106,Beauty,Lipstick,West,Pune,3,399,0,1197.0,454.86
+364,2026-04-26,CUST1188,Home & Kitchen,Mixer Grinder,North,Jaipur,2,2499,15,4248.3,1149.54
+365,2026-04-26,CUST1057,Sports,Yoga Mat,North,Lucknow,1,699,0,699.0,265.62
+366,2026-04-27,CUST1118,Home & Kitchen,Water Bottle,North,Delhi,1,399,20,319.2,71.82
+367,2026-04-27,CUST1219,Beauty,Shampoo,North,Lucknow,1,349,0,349.0,132.62
+368,2026-04-28,CUST1139,Electronics,Smart Watch,South,Hyderabad,1,2999,10,2699.1,839.72
+369,2026-05-01,CUST1229,Home & Kitchen,Mixer Grinder,North,Jaipur,2,2499,10,4498.2,1399.44
+370,2026-05-01,CUST1190,Home & Kitchen,Bedsheet Set,East,Guwahati,2,1099,15,1868.3,505.54
+371,2026-05-01,CUST1055,Sports,Yoga Mat,East,Guwahati,2,699,10,1258.2,391.44
+372,2026-05-02,CUST1104,Beauty,Sunscreen,North,Delhi,1,499,20,399.2,89.82
+373,2026-05-02,CUST1243,Clothing,Hoodie,South,Hyderabad,1,999,0,999.0,379.62
+374,2026-05-02,CUST1215,Clothing,Denim Jeans,South,Bengaluru,3,1299,0,3897.0,1480.86
+375,2026-05-02,CUST1153,Beauty,Shampoo,East,Kolkata,1,349,0,349.0,132.62
+376,2026-05-02,CUST1113,Clothing,Denim Jeans,North,Lucknow,1,1299,5,1234.05,428.67
+377,2026-05-03,CUST1084,Beauty,Shampoo,North,Delhi,1,349,0,349.0,132.62
+378,2026-05-03,CUST1131,Sports,Dumbbell Set,South,Bengaluru,1,1499,0,1499.0,569.62
+379,2026-05-03,CUST1063,Home & Kitchen,Non-Stick Pan,East,Guwahati,4,899,0,3596.0,1366.48
+380,2026-05-04,CUST1145,Home & Kitchen,Non-Stick Pan,West,Ahmedabad,2,899,10,1618.2,503.44
+381,2026-05-04,CUST1025,Clothing,Cotton T-Shirt,North,Jaipur,1,599,5,569.05,197.67
+382,2026-05-04,CUST1135,Home & Kitchen,Water Bottle,South,Chennai,2,399,5,758.1,263.34
+383,2026-05-04,CUST1089,Electronics,Wireless Earbuds,East,Guwahati,1,1499,5,1424.05,494.67
+384,2026-05-04,CUST1249,Clothing,Running Shoes,South,Bengaluru,1,1799,20,1439.2,323.82
+385,2026-05-05,CUST1069,Electronics,Smart Watch,North,Delhi,1,2999,10,2699.1,839.72
+386,2026-05-05,CUST1037,Electronics,USB-C Charger,South,Chennai,2,799,0,1598.0,607.24
+387,2026-05-05,CUST1215,Electronics,Smart Watch,South,Chennai,1,2999,5,2849.05,989.67
+388,2026-05-05,CUST1097,Home & Kitchen,Non-Stick Pan,North,Lucknow,1,899,5,854.05,296.67
+389,2026-05-05,CUST1243,Home & Kitchen,Bedsheet Set,West,Pune,1,1099,0,1099.0,417.62
+390,2026-05-05,CUST1073,Beauty,Shampoo,West,Mumbai,1,349,5,331.55,115.17
+391,2026-05-05,CUST1066,Electronics,Smart Watch,West,Mumbai,2,2999,0,5998.0,2279.24
+392,2026-05-06,CUST1027,Beauty,Shampoo,South,Bengaluru,1,349,10,314.1,97.72
+393,2026-05-06,CUST1237,Beauty,Lipstick,South,Hyderabad,2,399,5,758.1,263.34
+394,2026-05-06,CUST1199,Home & Kitchen,Bedsheet Set,East,Kolkata,1,1099,0,1099.0,417.62
+395,2026-05-06,CUST1126,Sports,Yoga Mat,West,Pune,3,699,0,2097.0,796.86
+396,2026-05-07,CUST1064,Beauty,Lipstick,South,Hyderabad,1,399,0,399.0,151.62
+397,2026-05-07,CUST1038,Home & Kitchen,Mixer Grinder,West,Mumbai,4,2499,10,8996.4,2798.88
+398,2026-05-09,CUST1056,Beauty,Sunscreen,East,Patna,2,499,5,948.1,329.34
+399,2026-05-09,CUST1106,Beauty,Face Wash,West,Pune,1,299,0,299.0,113.62
+400,2026-05-10,CUST1128,Clothing,Cotton T-Shirt,North,Jaipur,1,599,10,539.1,167.72
+401,2026-05-11,CUST1225,Electronics,USB-C Charger,North,Jaipur,1,799,20,639.2,143.82
+402,2026-05-11,CUST1024,Clothing,Cotton T-Shirt,East,Guwahati,4,599,15,2036.6,551.08
+403,2026-05-11,CUST1178,Home & Kitchen,Non-Stick Pan,South,Hyderabad,1,899,10,809.1,251.72
+404,2026-05-11,CUST1187,Sports,Yoga Mat,South,Hyderabad,2,699,5,1328.1,461.34
+405,2026-05-12,CUST1004,Sports,Dumbbell Set,South,Chennai,1,1499,5,1424.05,494.67
+406,2026-05-12,CUST1144,Electronics,USB-C Charger,East,Patna,1,799,15,679.15,183.77
+407,2026-05-12,CUST1153,Sports,Cricket Bat,South,Chennai,1,1999,0,1999.0,759.62
+408,2026-05-12,CUST1208,Sports,Cricket Bat,South,Hyderabad,3,1999,10,5397.3,1679.16
+409,2026-05-12,CUST1017,Home & Kitchen,Non-Stick Pan,North,Delhi,1,899,0,899.0,341.62
+410,2026-05-13,CUST1078,Clothing,Denim Jeans,East,Patna,1,1299,10,1169.1,363.72
+411,2026-05-13,CUST1229,Beauty,Lipstick,North,Delhi,1,399,0,399.0,151.62
+412,2026-05-13,CUST1204,Sports,Football,South,Chennai,1,799,5,759.05,263.67
+413,2026-05-14,CUST1178,Electronics,USB-C Charger,West,Ahmedabad,3,799,5,2277.15,791.01
+414,2026-05-14,CUST1147,Electronics,Wireless Earbuds,South,Bengaluru,3,1499,5,4272.15,1484.01
+415,2026-05-14,CUST1088,Sports,Yoga Mat,South,Chennai,1,699,20,559.2,125.82
+416,2026-05-14,CUST1165,Sports,Football,East,Patna,3,799,5,2277.15,791.01
+417,2026-05-14,CUST1159,Clothing,Denim Jeans,North,Jaipur,1,1299,0,1299.0,493.62
+418,2026-05-14,CUST1010,Electronics,Smart Watch,East,Kolkata,1,2999,10,2699.1,839.72
+419,2026-05-15,CUST1081,Electronics,Bluetooth Speaker,North,Jaipur,2,1999,15,3398.3,919.54
+420,2026-05-15,CUST1105,Home & Kitchen,Non-Stick Pan,West,Mumbai,2,899,10,1618.2,503.44
+421,2026-05-15,CUST1246,Electronics,Wireless Earbuds,North,Jaipur,1,1499,0,1499.0,569.62
+422,2026-05-15,CUST1011,Home & Kitchen,Non-Stick Pan,North,Jaipur,1,899,0,899.0,341.62
+423,2026-05-17,CUST1164,Clothing,Denim Jeans,South,Bengaluru,3,1299,0,3897.0,1480.86
+424,2026-05-17,CUST1112,Electronics,USB-C Charger,South,Hyderabad,1,799,0,799.0,303.62
+425,2026-05-17,CUST1166,Sports,Yoga Mat,North,Delhi,1,699,20,559.2,125.82
+426,2026-05-17,CUST1036,Sports,Yoga Mat,South,Bengaluru,2,699,10,1258.2,391.44
+427,2026-05-17,CUST1015,Sports,Cricket Bat,North,Jaipur,3,1999,0,5997.0,2278.86
+428,2026-05-18,CUST1057,Home & Kitchen,Mixer Grinder,East,Patna,3,2499,0,7497.0,2848.86
+429,2026-05-18,CUST1094,Sports,Yoga Mat,North,Jaipur,1,699,5,664.05,230.67
+430,2026-05-19,CUST1236,Sports,Yoga Mat,North,Jaipur,1,699,0,699.0,265.62
+431,2026-05-19,CUST1031,Electronics,USB-C Charger,North,Jaipur,1,799,0,799.0,303.62
+432,2026-05-19,CUST1151,Sports,Yoga Mat,West,Mumbai,1,699,0,699.0,265.62
+433,2026-05-19,CUST1098,Sports,Football,North,Jaipur,1,799,15,679.15,183.77
+434,2026-05-20,CUST1208,Beauty,Face Wash,North,Jaipur,2,299,10,538.2,167.44
+435,2026-05-20,CUST1102,Sports,Football,North,Jaipur,1,799,0,799.0,303.62
+436,2026-05-20,CUST1178,Home & Kitchen,Bedsheet Set,South,Chennai,1,1099,5,1044.05,362.67
+437,2026-05-21,CUST1020,Clothing,Running Shoes,North,Jaipur,1,1799,0,1799.0,683.62
+438,2026-05-21,CUST1077,Home & Kitchen,Mixer Grinder,East,Kolkata,4,2499,0,9996.0,3798.48
+439,2026-05-21,CUST1025,Beauty,Face Wash,West,Ahmedabad,1,299,5,284.05,98.67
+440,2026-05-21,CUST1210,Clothing,Hoodie,North,Jaipur,1,999,0,999.0,379.62
+441,2026-05-21,CUST1017,Electronics,Smart Watch,South,Chennai,3,2999,0,8997.0,3418.86
+442,2026-05-21,CUST1207,Home & Kitchen,Non-Stick Pan,North,Lucknow,2,899,15,1528.3,413.54
+443,2026-05-22,CUST1174,Home & Kitchen,Water Bottle,North,Lucknow,1,399,20,319.2,71.82
+444,2026-05-22,CUST1006,Clothing,Hoodie,North,Jaipur,2,999,0,1998.0,759.24
+445,2026-05-22,CUST1131,Sports,Dumbbell Set,West,Ahmedabad,2,1499,0,2998.0,1139.24
+446,2026-05-22,CUST1159,Home & Kitchen,Bedsheet Set,West,Mumbai,1,1099,0,1099.0,417.62
+447,2026-05-23,CUST1039,Beauty,Face Wash,South,Hyderabad,2,299,10,538.2,167.44
+448,2026-05-23,CUST1135,Clothing,Cotton T-Shirt,South,Hyderabad,1,599,10,539.1,167.72
+449,2026-05-23,CUST1195,Clothing,Denim Jeans,South,Hyderabad,2,1299,10,2338.2,727.44
+450,2026-05-24,CUST1028,Home & Kitchen,Water Bottle,West,Mumbai,2,399,5,758.1,263.34
+451,2026-05-24,CUST1123,Clothing,Hoodie,South,Bengaluru,2,999,0,1998.0,759.24
+452,2026-05-24,CUST1007,Sports,Dumbbell Set,West,Mumbai,1,1499,15,1274.15,344.77
+453,2026-05-24,CUST1048,Home & Kitchen,Water Bottle,North,Lucknow,3,399,0,1197.0,454.86
+454,2026-05-25,CUST1133,Electronics,USB-C Charger,West,Mumbai,1,799,20,639.2,143.82
+455,2026-05-25,CUST1040,Electronics,Bluetooth Speaker,West,Mumbai,1,1999,0,1999.0,759.62
+456,2026-05-25,CUST1013,Sports,Cricket Bat,East,Kolkata,1,1999,10,1799.1,559.72
+457,2026-05-25,CUST1121,Beauty,Sunscreen,North,Jaipur,1,499,10,449.1,139.72
+458,2026-05-25,CUST1148,Electronics,Bluetooth Speaker,North,Delhi,1,1999,15,1699.15,459.77
+459,2026-05-25,CUST1057,Home & Kitchen,Bedsheet Set,West,Pune,1,1099,0,1099.0,417.62
+460,2026-05-25,CUST1003,Electronics,Wireless Earbuds,South,Bengaluru,2,1499,5,2848.1,989.34
+461,2026-05-25,CUST1168,Sports,Dumbbell Set,East,Guwahati,4,1499,10,5396.4,1678.88
+462,2026-05-26,CUST1019,Clothing,Hoodie,South,Bengaluru,1,999,5,949.05,329.67
+463,2026-05-26,CUST1245,Home & Kitchen,Non-Stick Pan,East,Kolkata,3,899,0,2697.0,1024.86
+464,2026-05-26,CUST1235,Sports,Dumbbell Set,North,Lucknow,1,1499,10,1349.1,419.72
+465,2026-05-27,CUST1100,Sports,Football,North,Lucknow,3,799,0,2397.0,910.86
+466,2026-05-28,CUST1106,Sports,Dumbbell Set,East,Kolkata,1,1499,15,1274.15,344.77
+467,2026-06-01,CUST1055,Beauty,Sunscreen,East,Guwahati,4,499,0,1996.0,758.48
+468,2026-06-01,CUST1054,Electronics,Smart Watch,North,Lucknow,2,2999,0,5998.0,2279.24
+469,2026-06-01,CUST1063,Home & Kitchen,Non-Stick Pan,South,Bengaluru,2,899,5,1708.1,593.34
+470,2026-06-01,CUST1076,Home & Kitchen,Non-Stick Pan,North,Lucknow,1,899,10,809.1,251.72
+471,2026-06-02,CUST1144,Home & Kitchen,Water Bottle,North,Jaipur,2,399,0,798.0,303.24
+472,2026-06-02,CUST1059,Sports,Football,North,Lucknow,2,799,0,1598.0,607.24
+473,2026-06-02,CUST1133,Beauty,Lipstick,West,Ahmedabad,3,399,10,1077.3,335.16
+474,2026-06-02,CUST1182,Electronics,USB-C Charger,South,Chennai,1,799,0,799.0,303.62
+475,2026-06-02,CUST1012,Clothing,Hoodie,North,Lucknow,3,999,5,2847.15,989.01
+476,2026-06-02,CUST1226,Sports,Football,East,Kolkata,2,799,5,1518.1,527.34
+477,2026-06-02,CUST1180,Electronics,USB-C Charger,South,Chennai,1,799,0,799.0,303.62
+478,2026-06-03,CUST1232,Clothing,Hoodie,North,Delhi,1,999,15,849.15,229.77
+479,2026-06-03,CUST1236,Electronics,Bluetooth Speaker,North,Delhi,2,1999,10,3598.2,1119.44
+480,2026-06-03,CUST1029,Sports,Yoga Mat,South,Hyderabad,1,699,15,594.15,160.77
+481,2026-06-03,CUST1118,Sports,Cricket Bat,North,Lucknow,1,1999,0,1999.0,759.62
+482,2026-06-03,CUST1137,Beauty,Sunscreen,East,Guwahati,1,499,0,499.0,189.62
+483,2026-06-03,CUST1111,Home & Kitchen,Bedsheet Set,East,Guwahati,3,1099,10,2967.3,923.16
+484,2026-06-03,CUST1248,Home & Kitchen,Non-Stick Pan,North,Jaipur,1,899,5,854.05,296.67
+485,2026-06-03,CUST1110,Clothing,Denim Jeans,West,Ahmedabad,1,1299,0,1299.0,493.62
+486,2026-06-04,CUST1072,Clothing,Hoodie,North,Lucknow,1,999,5,949.05,329.67
+487,2026-06-04,CUST1124,Clothing,Cotton T-Shirt,South,Chennai,1,599,0,599.0,227.62
+488,2026-06-04,CUST1193,Home & Kitchen,Bedsheet Set,South,Chennai,1,1099,10,989.1,307.72
+489,2026-06-04,CUST1189,Clothing,Hoodie,East,Patna,1,999,10,899.1,279.72
+490,2026-06-05,CUST1041,Sports,Yoga Mat,South,Bengaluru,3,699,0,2097.0,796.86
+491,2026-06-05,CUST1034,Clothing,Cotton T-Shirt,South,Bengaluru,1,599,15,509.15,137.77
+492,2026-06-05,CUST1081,Clothing,Hoodie,North,Lucknow,1,999,0,999.0,379.62
+493,2026-06-05,CUST1058,Home & Kitchen,Water Bottle,North,Lucknow,1,399,0,399.0,151.62
+494,2026-06-05,CUST1136,Beauty,Sunscreen,West,Ahmedabad,1,499,5,474.05,164.67
+495,2026-06-05,CUST1203,Electronics,USB-C Charger,East,Patna,1,799,5,759.05,263.67
+496,2026-06-06,CUST1079,Sports,Dumbbell Set,North,Jaipur,1,1499,10,1349.1,419.72
+497,2026-06-06,CUST1247,Beauty,Shampoo,East,Patna,1,349,0,349.0,132.62
+498,2026-06-06,CUST1120,Clothing,Hoodie,West,Mumbai,4,999,0,3996.0,1518.48
+499,2026-06-06,CUST1250,Sports,Football,West,Mumbai,1,799,0,799.0,303.62
+500,2026-06-07,CUST1073,Home & Kitchen,Water Bottle,East,Guwahati,4,399,5,1516.2,526.68
+501,2026-06-08,CUST1125,Electronics,Bluetooth Speaker,North,Lucknow,3,1999,0,5997.0,2278.86
+502,2026-06-08,CUST1195,Electronics,USB-C Charger,North,Jaipur,1,799,0,799.0,303.62
+503,2026-06-08,CUST1030,Electronics,Bluetooth Speaker,East,Patna,1,1999,10,1799.1,559.72
+504,2026-06-09,CUST1112,Electronics,Bluetooth Speaker,North,Delhi,1,1999,10,1799.1,559.72
+505,2026-06-09,CUST1219,Electronics,Bluetooth Speaker,East,Kolkata,1,1999,20,1599.2,359.82
+506,2026-06-09,CUST1090,Electronics,Wireless Earbuds,North,Lucknow,2,1499,15,2548.3,689.54
+507,2026-06-09,CUST1161,Electronics,Wireless Earbuds,South,Bengaluru,1,1499,10,1349.1,419.72
+508,2026-06-10,CUST1039,Home & Kitchen,Non-Stick Pan,West,Ahmedabad,4,899,5,3416.2,1186.68
+509,2026-06-10,CUST1213,Electronics,Smart Watch,West,Pune,1,2999,5,2849.05,989.67
+510,2026-06-10,CUST1248,Sports,Football,North,Delhi,1,799,10,719.1,223.72
+511,2026-06-10,CUST1059,Home & Kitchen,Mixer Grinder,West,Ahmedabad,2,2499,20,3998.4,899.64
+512,2026-06-10,CUST1228,Home & Kitchen,Non-Stick Pan,South,Hyderabad,2,899,0,1798.0,683.24
+513,2026-06-10,CUST1014,Beauty,Shampoo,West,Ahmedabad,1,349,0,349.0,132.62
+514,2026-06-11,CUST1141,Sports,Football,North,Jaipur,1,799,5,759.05,263.67
+515,2026-06-11,CUST1202,Electronics,Smart Watch,North,Jaipur,2,2999,0,5998.0,2279.24
+516,2026-06-11,CUST1147,Clothing,Hoodie,North,Lucknow,1,999,0,999.0,379.62
+517,2026-06-12,CUST1144,Electronics,USB-C Charger,West,Ahmedabad,1,799,5,759.05,263.67
+518,2026-06-12,CUST1170,Beauty,Face Wash,South,Chennai,1,299,10,269.1,83.72
+519,2026-06-12,CUST1222,Home & Kitchen,Mixer Grinder,East,Patna,3,2499,5,7122.15,2474.01
+520,2026-06-12,CUST1012,Home & Kitchen,Bedsheet Set,South,Bengaluru,1,1099,10,989.1,307.72
+521,2026-06-12,CUST1154,Electronics,Bluetooth Speaker,West,Pune,1,1999,10,1799.1,559.72
+522,2026-06-13,CUST1166,Beauty,Shampoo,West,Ahmedabad,2,349,10,628.2,195.44
+523,2026-06-13,CUST1035,Home & Kitchen,Bedsheet Set,North,Delhi,1,1099,15,934.15,252.77
+524,2026-06-13,CUST1035,Beauty,Face Wash,West,Mumbai,1,299,5,284.05,98.67
+525,2026-06-14,CUST1065,Sports,Football,North,Delhi,2,799,5,1518.1,527.34
+526,2026-06-14,CUST1208,Sports,Football,East,Kolkata,3,799,20,1917.6,431.46
+527,2026-06-14,CUST1125,Sports,Dumbbell Set,East,Guwahati,2,1499,15,2548.3,689.54
+528,2026-06-14,CUST1243,Home & Kitchen,Non-Stick Pan,South,Bengaluru,2,899,10,1618.2,503.44
+529,2026-06-15,CUST1135,Home & Kitchen,Water Bottle,North,Jaipur,1,399,5,379.05,131.67
+530,2026-06-15,CUST1020,Electronics,Smart Watch,South,Hyderabad,1,2999,10,2699.1,839.72
+531,2026-06-15,CUST1202,Electronics,Wireless Earbuds,North,Jaipur,2,1499,0,2998.0,1139.24
+532,2026-06-15,CUST1102,Home & Kitchen,Mixer Grinder,North,Delhi,2,2499,10,4498.2,1399.44
+533,2026-06-15,CUST1086,Clothing,Cotton T-Shirt,North,Lucknow,1,599,0,599.0,227.62
+534,2026-06-16,CUST1176,Electronics,USB-C Charger,West,Pune,1,799,5,759.05,263.67
+535,2026-06-16,CUST1131,Clothing,Hoodie,South,Bengaluru,1,999,15,849.15,229.77
+536,2026-06-16,CUST1202,Clothing,Running Shoes,North,Jaipur,1,1799,0,1799.0,683.62
+537,2026-06-16,CUST1177,Clothing,Hoodie,West,Ahmedabad,1,999,5,949.05,329.67
+538,2026-06-16,CUST1155,Sports,Dumbbell Set,North,Delhi,1,1499,0,1499.0,569.62
+539,2026-06-16,CUST1068,Electronics,USB-C Charger,North,Delhi,1,799,15,679.15,183.77
+540,2026-06-16,CUST1133,Home & Kitchen,Non-Stick Pan,North,Lucknow,1,899,5,854.05,296.67
+541,2026-06-16,CUST1192,Sports,Cricket Bat,South,Chennai,1,1999,15,1699.15,459.77
+542,2026-06-17,CUST1153,Clothing,Denim Jeans,North,Lucknow,1,1299,0,1299.0,493.62
+543,2026-06-17,CUST1166,Beauty,Face Wash,West,Ahmedabad,1,299,0,299.0,113.62
+544,2026-06-18,CUST1149,Home & Kitchen,Bedsheet Set,West,Mumbai,3,1099,0,3297.0,1252.86
+545,2026-06-18,CUST1126,Electronics,Wireless Earbuds,South,Bengaluru,1,1499,10,1349.1,419.72
+546,2026-06-18,CUST1027,Home & Kitchen,Non-Stick Pan,East,Kolkata,2,899,10,1618.2,503.44
+547,2026-06-18,CUST1048,Home & Kitchen,Water Bottle,North,Lucknow,1,399,0,399.0,151.62
+548,2026-06-18,CUST1026,Beauty,Sunscreen,East,Kolkata,1,499,0,499.0,189.62
+549,2026-06-18,CUST1094,Home & Kitchen,Mixer Grinder,South,Hyderabad,1,2499,10,2249.1,699.72
+550,2026-06-19,CUST1213,Beauty,Face Wash,South,Hyderabad,1,299,5,284.05,98.67
+551,2026-06-19,CUST1065,Home & Kitchen,Non-Stick Pan,South,Chennai,1,899,20,719.2,161.82
+552,2026-06-19,CUST1130,Electronics,USB-C Charger,West,Pune,1,799,5,759.05,263.67
+553,2026-06-20,CUST1213,Home & Kitchen,Bedsheet Set,South,Bengaluru,3,1099,15,2802.45,758.31
+554,2026-06-20,CUST1080,Clothing,Cotton T-Shirt,South,Hyderabad,2,599,15,1018.3,275.54
+555,2026-06-20,CUST1062,Sports,Yoga Mat,South,Chennai,1,699,0,699.0,265.62
+556,2026-06-20,CUST1094,Beauty,Shampoo,North,Jaipur,1,349,5,331.55,115.17
+557,2026-06-20,CUST1081,Clothing,Cotton T-Shirt,North,Lucknow,3,599,0,1797.0,682.86
+558,2026-06-20,CUST1191,Clothing,Hoodie,East,Kolkata,3,999,0,2997.0,1138.86
+559,2026-06-21,CUST1107,Clothing,Cotton T-Shirt,South,Hyderabad,1,599,10,539.1,167.72
+560,2026-06-21,CUST1009,Electronics,USB-C Charger,West,Ahmedabad,1,799,10,719.1,223.72
+561,2026-06-21,CUST1121,Sports,Football,North,Lucknow,1,799,5,759.05,263.67
+562,2026-06-21,CUST1113,Clothing,Cotton T-Shirt,North,Lucknow,1,599,10,539.1,167.72
+563,2026-06-21,CUST1146,Electronics,Smart Watch,South,Hyderabad,1,2999,5,2849.05,989.67
+564,2026-06-21,CUST1202,Home & Kitchen,Bedsheet Set,North,Lucknow,2,1099,15,1868.3,505.54
+565,2026-06-21,CUST1236,Clothing,Running Shoes,North,Lucknow,2,1799,10,3238.2,1007.44
+566,2026-06-22,CUST1017,Beauty,Sunscreen,West,Pune,2,499,10,898.2,279.44
+567,2026-06-22,CUST1218,Home & Kitchen,Mixer Grinder,West,Ahmedabad,2,2499,0,4998.0,1899.24
+568,2026-06-22,CUST1249,Sports,Football,North,Delhi,1,799,20,639.2,143.82
+569,2026-06-22,CUST1136,Home & Kitchen,Bedsheet Set,North,Delhi,1,1099,10,989.1,307.72
+570,2026-06-23,CUST1097,Beauty,Face Wash,North,Lucknow,3,299,0,897.0,340.86
+571,2026-06-23,CUST1199,Sports,Football,East,Patna,3,799,5,2277.15,791.01
+572,2026-06-23,CUST1180,Home & Kitchen,Mixer Grinder,North,Jaipur,3,2499,5,7122.15,2474.01
+573,2026-06-23,CUST1027,Home & Kitchen,Non-Stick Pan,North,Lucknow,1,899,10,809.1,251.72
+574,2026-06-24,CUST1114,Beauty,Sunscreen,North,Delhi,2,499,0,998.0,379.24
+575,2026-06-24,CUST1178,Beauty,Sunscreen,West,Pune,1,499,0,499.0,189.62
+576,2026-06-24,CUST1199,Electronics,Wireless Earbuds,East,Patna,4,1499,10,5396.4,1678.88
+577,2026-06-25,CUST1043,Sports,Dumbbell Set,West,Mumbai,2,1499,15,2548.3,689.54
+578,2026-06-25,CUST1237,Clothing,Cotton T-Shirt,North,Delhi,4,599,0,2396.0,910.48
+579,2026-06-25,CUST1158,Home & Kitchen,Non-Stick Pan,East,Guwahati,3,899,0,2697.0,1024.86
+580,2026-06-25,CUST1137,Electronics,Wireless Earbuds,West,Pune,2,1499,5,2848.1,989.34
+581,2026-06-25,CUST1183,Electronics,Wireless Earbuds,South,Chennai,1,1499,0,1499.0,569.62
+582,2026-06-25,CUST1075,Home & Kitchen,Non-Stick Pan,North,Lucknow,1,899,0,899.0,341.62
+583,2026-06-25,CUST1058,Sports,Yoga Mat,North,Lucknow,1,699,10,629.1,195.72
+584,2026-06-26,CUST1225,Home & Kitchen,Bedsheet Set,South,Bengaluru,1,1099,15,934.15,252.77
+585,2026-06-26,CUST1220,Clothing,Hoodie,North,Lucknow,1,999,15,849.15,229.77
+586,2026-06-26,CUST1020,Home & Kitchen,Non-Stick Pan,East,Patna,2,899,5,1708.1,593.34
+587,2026-06-26,CUST1229,Home & Kitchen,Bedsheet Set,East,Guwahati,1,1099,5,1044.05,362.67
+588,2026-06-26,CUST1167,Clothing,Cotton T-Shirt,South,Chennai,2,599,10,1078.2,335.44
+589,2026-06-26,CUST1168,Sports,Football,South,Chennai,2,799,10,1438.2,447.44
+590,2026-06-26,CUST1188,Beauty,Face Wash,North,Jaipur,2,299,0,598.0,227.24
+591,2026-06-27,CUST1182,Beauty,Lipstick,North,Delhi,2,399,10,718.2,223.44
+592,2026-06-27,CUST1133,Electronics,Wireless Earbuds,East,Guwahati,1,1499,0,1499.0,569.62
+593,2026-06-27,CUST1169,Sports,Football,East,Guwahati,2,799,5,1518.1,527.34
+594,2026-06-27,CUST1201,Clothing,Running Shoes,South,Hyderabad,1,1799,5,1709.05,593.67
+595,2026-06-28,CUST1069,Electronics,Wireless Earbuds,East,Kolkata,2,1499,5,2848.1,989.34
+596,2026-06-28,CUST1125,Sports,Dumbbell Set,South,Chennai,2,1499,15,2548.3,689.54
+597,2026-06-28,CUST1006,Beauty,Sunscreen,North,Jaipur,2,499,5,948.1,329.34
+598,2026-06-28,CUST1083,Electronics,Bluetooth Speaker,South,Hyderabad,2,1999,5,3798.1,1319.34
+599,2026-06-28,CUST1194,Beauty,Sunscreen,West,Ahmedabad,2,499,5,948.1,329.34
+600,2026-06-28,CUST1032,Home & Kitchen,Water Bottle,West,Mumbai,2,399,5,758.1,263.34
